@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <div class="content" id="content">
+            <!-- Page 1: Initial greeting -->
+            <div class="page active" id="page1">
+                <h1 class="fade-in">Hi There! ✨</h1>
+                <p class="fade-in-delay">I have something special to ask you...</p>
+                <button class="btn" onclick="nextPage()">Continue</button>
+            </div>
+
+            <!-- Page 2: Build up -->
+            <div class="page" id="page2">
+                <h2 class="fade-in">Every moment with you...</h2>
+                <p class="fade-in-delay">Makes my day brighter</p>
+                <p class="fade-in-delay-2">Makes me smile without trying</p>
+                <p class="fade-in-delay-3">Makes me believe in something special</p>
+                <button class="btn" onclick="nextPage()">Continue</button>
+            </div>
+
+            <!-- Page 3: The question -->
+            <div class="page" id="page3">
+                <h1 class="fade-in heart-beat">Will You Be Mine? ❤️</h1>
+                <div class="button-container">
+                    <button class="btn btn-yes" id="yesBtn" onclick="answer('yes')">Yes!</button>
+                    <button class="btn btn-no" id="noBtn" onmouseover="moveButton()">No</button>
+                </div>
+            </div>
+
+            <!-- Page 4: Happy ending -->
+            <div class="page" id="page4">
+                <h1 class="fade-in celebration">🎉 Yes! 🎉</h1>
+                <p class="fade-in-delay">You just made me the happiest person!</p>
+                <div class="hearts-animation">
+                    <div class="heart">❤️</div>
+                    <div class="heart">💕</div>
+                    <div class="heart">💖</div>
+                    <div class="heart">💗</div>
+                    <div class="heart">💝</div>
+                </div>
+            </div>
+
+            <!-- Page 5: Sad ending (hard to reach) -->
+            <div class="page" id="page5">
+                <h2 class="fade-in">Are you sure? 🥺</h2>
+                <p class="fade-in-delay">Maybe think about it again?</p>
+                <button class="btn" onclick="goToPage(3)">Go Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
